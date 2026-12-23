@@ -268,3 +268,7 @@ Route::group(['middleware' => 'prevent-back-history'], function () {
         return view('total_paper_purchases');
     })->name('total_paper_purchases');
 });
+
+Auth::routes();
+
+Route::get('/home', 'HomeController@index')->name('home');
